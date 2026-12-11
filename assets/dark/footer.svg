@@ -1,8 +1,8 @@
 <svg viewBox="0 0 1000 116" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Status: building. Envy. India. Krish-Envy28">
   <style>
-    :root { --ink: #FFFFFF; --body: #D4D4D8; --muted: #8E8E93; --dim: #52525B; --rule: #27272A; --hairline: #18181B; --surface: #09090B; --accent: #FF5C00; }
-    .display { font-family: "Syne", "Space Grotesk", ui-sans-serif, system-ui, -apple-system, sans-serif; font-weight: 800; }
-    .mono { font-family: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; }
+    :root { --ink: #FFFFFF; --body: #D4D4D8; --muted: #A1A1AA; --dim: #71717A; --rule: #3F3F46; --hairline: #18181B; --surface: #09090B; --accent: #D4D4D8; }
+    .display { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-weight: 800; }
+    .mono { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
     .draw { stroke: var(--rule); stroke-width: 1; stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: d 1.4s cubic-bezier(.6,0,.2,1) forwards; }
     @keyframes d { to { stroke-dashoffset: 0; } }
     .dot { animation: p 2.2s ease-in-out infinite; }

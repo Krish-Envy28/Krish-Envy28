@@ -1,8 +1,8 @@
 <svg viewBox="0 0 1000 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Neural map: AI workflows, UI/UX design, embedded systems, and web engineering">
   <style>
-    :root { --ink: #FFFFFF; --body: #D4D4D8; --muted: #8E8E93; --dim: #52525B; --rule: #27272A; --hairline: #18181B; --surface: #09090B; --accent: #FF5C00; }
-    .display { font-family: "Syne", "Space Grotesk", ui-sans-serif, system-ui, -apple-system, sans-serif; font-weight: 800; }
-    .mono { font-family: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; }
+    :root { --ink: #FFFFFF; --body: #D4D4D8; --muted: #A1A1AA; --dim: #71717A; --rule: #3F3F46; --hairline: #18181B; --surface: #09090B; --accent: #D4D4D8; }
+    .display { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-weight: 800; }
+    .mono { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
     .node { fill: var(--surface); stroke: var(--rule); stroke-width: 1; }
     .wire { stroke: var(--rule); stroke-width: 1; stroke-dasharray: 500; stroke-dashoffset: 500; animation: draw 1.5s cubic-bezier(.6,0,.2,1) forwards; }
     @keyframes draw { to { stroke-dashoffset: 0; } }
@@ -89,5 +89,5 @@
   <g class="pop p2"><rect class="node" x="550" y="368" width="210" height="54"/><text fill="var(--ink)" class="mono" x="655" y="391" font-size="11.5" letter-spacing="0.8" text-anchor="middle">ml &amp; data pipelines</text><text fill="var(--muted)" class="mono" x="655" y="410" font-size="9" letter-spacing="0.8" text-anchor="middle">Python · TensorFlow · NumPy</text></g>
 
   <line x1="48" y1="488" x2="952" y2="488" stroke="var(--rule)"/>
-  <text fill="var(--dim)" class="mono" x="952" y="508" font-size="10" letter-spacing="2" text-anchor="end">ORANGE PULSES — DATA IN MOTION</text>
+  <text fill="var(--dim)" class="mono" x="952" y="508" font-size="10" letter-spacing="2" text-anchor="end">SILVER PULSES — DATA IN MOTION</text>
 </svg>

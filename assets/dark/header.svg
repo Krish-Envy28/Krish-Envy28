@@ -1,13 +1,13 @@
 <svg viewBox="0 0 1000 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Krish Shree Surya — Envy. AI Engineer, Frontend Developer &amp; UI/UX Designer">
   <style>
     :root {
-      --ink: #FFFFFF; --body: #D4D4D8; --muted: #8E8E93; --dim: #52525B;
-      --rule: #27272A; --hairline: #18181B; --surface: #09090B;
-      --accent: #FF5C00; --invert-bg: #FFFFFF; --invert-fg: #000000;
+      --ink: #FFFFFF; --body: #D4D4D8; --muted: #A1A1AA; --dim: #71717A;
+      --rule: #3F3F46; --hairline: #18181B; --surface: #09090B;
+      --accent: #D4D4D8; --invert-bg: #FFFFFF; --invert-fg: #000000;
     }
-    .display { font-family: "Syne", "Space Grotesk", ui-sans-serif, system-ui, -apple-system, sans-serif; font-weight: 800; }
-    .sans { font-family: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif; }
-    .mono { font-family: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; }
+    .display { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-weight: 800; }
+    .sans { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .mono { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
     .draw { stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: draw 1.3s cubic-bezier(.6,0,.2,1) forwards; }
     @keyframes draw { to { stroke-dashoffset: 0; } }
     .rise { opacity: 0; animation: rise .85s cubic-bezier(.2,.7,.2,1) forwards; }

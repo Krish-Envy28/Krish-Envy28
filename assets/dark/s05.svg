@@ -1,8 +1,8 @@
 <svg viewBox="0 0 1000 84" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Section 05 — SIGNAL">
   <style>
-    :root { --ink: #FFFFFF; --muted: #8E8E93; --dim: #52525B; --ghost: #18181B; --rule: #27272A; --accent: #FF5C00; }
-    .display { font-family: "Syne", "Space Grotesk", ui-sans-serif, system-ui, -apple-system, sans-serif; font-weight: 800; }
-    .mono { font-family: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; }
+    :root { --ink: #FFFFFF; --muted: #A1A1AA; --dim: #71717A; --ghost: #27272A; --rule: #3F3F46; --accent: #D4D4D8; }
+    .display { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-weight: 800; }
+    .mono { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
     .draw { stroke: var(--rule); stroke-width: 1; stroke-dasharray: 760; stroke-dashoffset: 760; animation: d 1.2s cubic-bezier(.6,0,.2,1) .15s forwards; }
     @keyframes d { to { stroke-dashoffset: 0; } }
     .f { opacity: 0; animation: f .7s ease .08s forwards; }

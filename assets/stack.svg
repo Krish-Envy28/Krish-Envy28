@@ -1,7 +1,7 @@
 <svg viewBox="0 0 1000 264" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stack — languages, ai/ml, design, web, embedded, data and tools">
   <style>
-    :root { --ink: #09090B; --body: #3F3F46; --muted: #71717A; --dim: #A1A1AA; --rule: #D4D4D8; --hairline: #E4E4E7; --surface: #F4F4F5; --accent: #FF5C00; }
-    .mono { font-family: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; }
+    :root { --ink: #000000; --body: #27272A; --muted: #71717A; --dim: #A1A1AA; --rule: #D4D4D8; --hairline: #E4E4E7; --surface: #F4F4F5; --accent: #52525B; }
+    .mono { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
     .rise { opacity: 0; animation: rise .6s cubic-bezier(.2,.7,.2,1) forwards; }
     @keyframes rise { from { opacity:0; transform:translateY(6px); } to { opacity:1; transform:translateY(0); } }
     .a1{animation-delay:.08s} .a2{animation-delay:.16s} .a3{animation-delay:.24s} .a4{animation-delay:.32s} .a5{animation-delay:.40s} .a6{animation-delay:.48s}

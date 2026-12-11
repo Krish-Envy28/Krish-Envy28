@@ -1,9 +1,9 @@
 <svg viewBox="0 0 1000 284" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="whoami — bio, core expertise, education">
   <style>
-    :root { --ink: #09090B; --body: #3F3F46; --muted: #71717A; --dim: #A1A1AA; --rule: #D4D4D8; --hairline: #E4E4E7; --surface: #F4F4F5; --accent: #FF5C00; }
-    .display { font-family: "Syne", "Space Grotesk", ui-sans-serif, system-ui, -apple-system, sans-serif; font-weight: 800; }
-    .sans { font-family: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif; }
-    .mono { font-family: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; }
+    :root { --ink: #000000; --body: #27272A; --muted: #71717A; --dim: #A1A1AA; --rule: #D4D4D8; --hairline: #E4E4E7; --surface: #F4F4F5; --accent: #52525B; }
+    .display { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-weight: 800; }
+    .sans { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .mono { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
     .rise { opacity: 0; animation: rise .7s cubic-bezier(.2,.7,.2,1) forwards; }
     @keyframes rise { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
     .a1{animation-delay:.1s} .a2{animation-delay:.22s} .a3{animation-delay:.34s} .a4{animation-delay:.46s} .a5{animation-delay:.58s} .a6{animation-delay:.7s}
