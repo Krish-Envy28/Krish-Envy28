@@ -1,56 +1,91 @@
-<svg viewBox="0 0 1000 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Krish — AI &amp; Embedded Systems Engineer">
+<svg viewBox="0 0 1000 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Krish Shree Surya — Envy. AI Engineer, Frontend Developer &amp; UI/UX Designer">
   <style>
-    :root { --bone: #DDDDDD; --rule: #444444; --muted: #777777; --dim: #666666; --accent: #AAAAAA; }
-    .mono { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
-    .draw { stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: draw 1.4s cubic-bezier(.6,0,.2,1) forwards; }
+    :root {
+      --ink: #FFFFFF; --body: #D4D4D8; --muted: #8E8E93; --dim: #52525B;
+      --rule: #27272A; --hairline: #18181B; --surface: #09090B;
+      --accent: #FF5C00; --invert-bg: #FFFFFF; --invert-fg: #000000;
+    }
+    .display { font-family: "Syne", "Space Grotesk", ui-sans-serif, system-ui, -apple-system, sans-serif; font-weight: 800; }
+    .sans { font-family: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif; }
+    .mono { font-family: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; }
+    .draw { stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: draw 1.3s cubic-bezier(.6,0,.2,1) forwards; }
     @keyframes draw { to { stroke-dashoffset: 0; } }
-    .rise { opacity: 0; animation: rise .9s cubic-bezier(.2,.7,.2,1) forwards; }
-    @keyframes rise { from { opacity:0;transform:translateY(12px); } to { opacity:1;transform:translateY(0); } }
+    .rise { opacity: 0; animation: rise .85s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes rise { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
     .fade { opacity: 0; animation: fade .7s ease forwards; }
     @keyframes fade { to { opacity: 1; } }
-    .a1{animation-delay:.2s} .a2{animation-delay:.5s} .a3{animation-delay:.9s} .a4{animation-delay:1.2s} .a5{animation-delay:1.4s} .a6{animation-delay:1.7s}
+    .a1{animation-delay:.15s} .a2{animation-delay:.35s} .a3{animation-delay:.6s} .a4{animation-delay:.85s} .a5{animation-delay:1.05s} .a6{animation-delay:1.25s}
     .rot { opacity:0; animation: rot 12s linear infinite; }
-    .r1{animation-delay:1.7s} .r2{animation-delay:4.7s} .r3{animation-delay:7.7s} .r4{animation-delay:10.7s}
-    @keyframes rot { 0%{opacity:0} 1.5%{opacity:1} 18%{opacity:1} 20%{opacity:0} 100%{opacity:0} }
+    .r1{animation-delay:1.0s} .r2{animation-delay:4.0s} .r3{animation-delay:7.0s} .r4{animation-delay:10.0s}
+    @keyframes rot { 0%{opacity:0} 2.5%{opacity:1} 23%{opacity:1} 25.5%{opacity:0} 100%{opacity:0} }
     @media (prefers-reduced-motion: reduce) {
       .draw,.rise,.fade,.rot { animation: none; }
       .draw{stroke-dashoffset:0} .rise,.fade{opacity:1} .rot{opacity:0} .rot.r1{opacity:1}
     }
   </style>
 
-  <line class="draw a1" x1="48" y1="58" x2="952" y2="58" stroke="var(--rule)" stroke-width="1"/>
+  <!-- architectural grid hairlines -->
+  <line x1="274" y1="20" x2="274" y2="395" stroke="var(--hairline)" stroke-width="1"/>
+  <line x1="500" y1="20" x2="500" y2="395" stroke="var(--hairline)" stroke-width="1"/>
+  <line x1="726" y1="20" x2="726" y2="395" stroke="var(--hairline)" stroke-width="1"/>
+
+  <!-- top meta bar -->
+  <line class="draw a1" x1="48" y1="54" x2="952" y2="54" stroke="var(--rule)" stroke-width="1"/>
   <g class="fade a1">
-    <text class="mono" fill="var(--muted)" x="48" y="44" font-size="11" letter-spacing="3.5">PROFILE — INDEX Nº 001</text>
-    <text class="mono" fill="var(--muted)" x="952" y="44" font-size="11" letter-spacing="3.5" text-anchor="end">INDIA — ECE</text>
+    <text class="display" fill="var(--ink)" x="48" y="39" font-size="18" letter-spacing="-0.5">Envy<tspan fill="var(--accent)">.</tspan></text>
+    <text class="mono" fill="var(--muted)" x="116" y="38" font-size="10.5" letter-spacing="2.5">/ PORTFOLIO — INDEX Nº 001</text>
+    <text class="mono" fill="var(--muted)" x="952" y="38" font-size="10.5" letter-spacing="2.5" text-anchor="end">INDIA · B.E. ECE · 2026</text>
   </g>
 
+  <!-- corner crosshairs -->
+  <g stroke="var(--dim)" stroke-width="1" class="fade a1">
+    <line x1="44" y1="54" x2="52" y2="54"/><line x1="48" y1="50" x2="48" y2="58"/>
+    <line x1="948" y1="54" x2="956" y2="54"/><line x1="952" y1="50" x2="952" y2="58"/>
+  </g>
+
+  <!-- hero display identity -->
   <g class="rise a2">
-    <text fill="var(--bone)" class="mono" x="46" y="176" font-size="72" letter-spacing="-2">Krish</text>
+    <text class="mono" fill="var(--accent)" x="48" y="96" font-size="10.5" letter-spacing="3">/ INTRODUCTION</text>
+    <text class="display" fill="var(--ink)" x="46" y="156" font-size="56" letter-spacing="-2">KRISH SHREE SURYA<tspan fill="var(--accent)">.</tspan></text>
   </g>
   <g class="fade a3">
-    <text fill="var(--muted)" class="mono" x="48" y="214" font-size="19">ECE Student · AI &amp; Embedded Systems Engineer</text>
+    <text class="mono" fill="var(--body)" x="48" y="190" font-size="13.5" letter-spacing="1.8">AI ENGINEER  ·  FRONTEND DEVELOPER  ·  UI/UX DESIGNER</text>
   </g>
 
+  <!-- rotating disciplines (seamless 12s cycle) -->
   <g class="fade a4">
-  <text fill="var(--dim)" class="mono" x="48" y="274" font-size="12.5" letter-spacing="1">focus  ▸</text>
-  <text fill="var(--accent)" class="mono rot r1" x="128" y="274" font-size="12.5" letter-spacing="1">artificial intelligence · generative AI · deep learning</text>
-  <text fill="var(--accent)" class="mono rot r2" x="128" y="274" font-size="12.5" letter-spacing="1">robotics · raspberry pi · embedded systems · IoT</text>
-  <text fill="var(--accent)" class="mono rot r3" x="128" y="274" font-size="12.5" letter-spacing="1">voice assistants · AI-powered applications · automation</text>
-  <text fill="var(--accent)" class="mono rot r4" x="128" y="274" font-size="12.5" letter-spacing="1">software development · data-driven solutions · prototyping</text>
-  </g>
-  <g class="fade a5">
-    <text fill="var(--dim)" class="mono" x="48" y="300" font-size="12.5" letter-spacing="1">open to internships · collaboration · research</text>
+    <text class="mono" fill="var(--muted)" x="48" y="252" font-size="11.5" letter-spacing="1.5">FOCUS <tspan fill="var(--accent)">▸</tspan></text>
+    <text class="mono rot r1" fill="var(--ink)" x="122" y="252" font-size="12" letter-spacing="0.8">AI agentic workflows · LLMs · prompt engineering</text>
+    <text class="mono rot r2" fill="var(--ink)" x="122" y="252" font-size="12" letter-spacing="0.8">UI/UX design systems · Figma · visual craft</text>
+    <text class="mono rot r3" fill="var(--ink)" x="122" y="252" font-size="12" letter-spacing="0.8">React · TypeScript · full-stack web interfaces</text>
+    <text class="mono rot r4" fill="var(--ink)" x="122" y="252" font-size="12" letter-spacing="0.8">embedded systems · Raspberry Pi · hardware + AI</text>
   </g>
 
-  <line class="draw a5" x1="48" y1="342" x2="952" y2="342" stroke="var(--rule)" stroke-width="1"/>
+  <g class="fade a5">
+    <text class="mono" fill="var(--muted)" x="48" y="284" font-size="11" letter-spacing="1.2">CURRENTLY · <tspan fill="var(--body)">Front-End AI Engineering Intern @ FlyRank AI</tspan></text>
+    <text class="mono" fill="var(--muted)" x="48" y="308" font-size="11" letter-spacing="1.2">OPEN TO   · <tspan fill="var(--body)">internships · research · product design</tspan></text>
+  </g>
+
+  <!-- inverted manifesto card (signature Envy. motif) -->
+  <g class="rise a4">
+    <rect x="614" y="206" width="338" height="114" fill="var(--invert-bg)"/>
+    <rect x="614" y="206" width="4" height="114" fill="var(--accent)"/>
+    <text class="mono" fill="var(--accent)" x="634" y="232" font-size="9.5" letter-spacing="2.5">// MANIFESTO</text>
+    <text class="display" fill="var(--invert-fg)" x="634" y="260" font-size="15.5" letter-spacing="-0.3">DESIGNING STRUCTURED</text>
+    <text class="display" fill="var(--invert-fg)" x="634" y="280" font-size="15.5" letter-spacing="-0.3">INTERFACES FOR SCALE.</text>
+    <text class="mono" fill="var(--dim)" x="634" y="304" font-size="9.5" letter-spacing="1.5">WHERE DESIGN MEETS INTELLIGENCE</text>
+  </g>
+
+  <!-- bottom architectural bar -->
+  <line class="draw a5" x1="48" y1="352" x2="952" y2="352" stroke="var(--rule)" stroke-width="1"/>
   <g class="fade a6">
-    <text fill="var(--muted)" class="mono" x="48" y="374" font-size="11.5" letter-spacing="3">AI &amp; GENAI</text>
-    <text fill="var(--accent)" class="mono" x="210" y="374" font-size="11.5">·</text>
-    <text fill="var(--muted)" class="mono" x="230" y="374" font-size="11.5" letter-spacing="3">EMBEDDED SYSTEMS</text>
-    <text fill="var(--accent)" class="mono" x="460" y="374" font-size="11.5">·</text>
-    <text fill="var(--muted)" class="mono" x="480" y="374" font-size="11.5" letter-spacing="3">ROBOTICS</text>
-    <text fill="var(--accent)" class="mono" x="610" y="374" font-size="11.5">·</text>
-    <text fill="var(--muted)" class="mono" x="630" y="374" font-size="11.5" letter-spacing="3">SOFTWARE DEV</text>
-    <text fill="var(--muted)" class="mono" x="952" y="374" font-size="11.5" letter-spacing="3" text-anchor="end">KRISH-ENVY28</text>
+    <text class="mono" fill="var(--muted)" x="48"  y="382" font-size="10.5" letter-spacing="2.5">AI WORKFLOWS</text>
+    <text class="mono" fill="var(--accent)" x="208" y="382" font-size="11">·</text>
+    <text class="mono" fill="var(--muted)" x="228" y="382" font-size="10.5" letter-spacing="2.5">UI/UX SYSTEMS</text>
+    <text class="mono" fill="var(--accent)" x="392" y="382" font-size="11">·</text>
+    <text class="mono" fill="var(--muted)" x="412" y="382" font-size="10.5" letter-spacing="2.5">FRONTEND</text>
+    <text class="mono" fill="var(--accent)" x="518" y="382" font-size="11">·</text>
+    <text class="mono" fill="var(--muted)" x="538" y="382" font-size="10.5" letter-spacing="2.5">EMBEDDED</text>
+    <text class="mono" fill="var(--ink)" x="952" y="382" font-size="10.5" letter-spacing="2.5" text-anchor="end">KRISH-ENVY28</text>
   </g>
 </svg>

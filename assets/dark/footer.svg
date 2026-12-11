@@ -1,19 +1,24 @@
-<svg viewBox="0 0 1000 110" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Status: building. India. Krish-Envy28">
+<svg viewBox="0 0 1000 116" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Status: building. Envy. India. Krish-Envy28">
   <style>
-    :root { --bone: #DDDDDD; --muted: #777777; --rule: #444444; --accent: #AAAAAA; }
-    .mono { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
-    .draw { stroke: var(--rule); stroke-width: 1; stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: d 1.6s cubic-bezier(.6,0,.2,1) forwards; }
+    :root { --ink: #FFFFFF; --body: #D4D4D8; --muted: #8E8E93; --dim: #52525B; --rule: #27272A; --hairline: #18181B; --surface: #09090B; --accent: #FF5C00; }
+    .display { font-family: "Syne", "Space Grotesk", ui-sans-serif, system-ui, -apple-system, sans-serif; font-weight: 800; }
+    .mono { font-family: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; }
+    .draw { stroke: var(--rule); stroke-width: 1; stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: d 1.4s cubic-bezier(.6,0,.2,1) forwards; }
     @keyframes d { to { stroke-dashoffset: 0; } }
-    .dot { animation: p 2.4s ease-in-out infinite; }
-    .ring { animation: r 2.4s ease-out infinite; transform-origin: 60px 64px; }
+    .dot { animation: p 2.2s ease-in-out infinite; }
+    .ring { animation: r 2.2s ease-out infinite; transform-origin: 60px 66px; }
     @keyframes p { 0%,100%{opacity:1} 50%{opacity:.35} }
-    @keyframes r { 0%{transform:scale(.4);opacity:.8} 80%,100%{transform:scale(2.6);opacity:0} }
+    @keyframes r { 0%{transform:scale(.4);opacity:.85} 80%,100%{transform:scale(2.6);opacity:0} }
     @media (prefers-reduced-motion: reduce) { .draw,.dot,.ring{animation:none} .draw{stroke-dashoffset:0} .ring{opacity:0} }
   </style>
   <line class="draw" x1="48" y1="24" x2="952" y2="24"/>
-  <circle class="ring" cx="60" cy="64" r="5" stroke="var(--accent)" stroke-width="1" fill="none"/>
-  <circle class="dot" cx="60" cy="64" r="4" fill="var(--accent)"/>
-  <text class="mono" x="82" y="62" font-size="12" letter-spacing="3" fill="var(--bone)">STATUS &#8212; BUILDING</text>
-  <text class="mono" x="82" y="82" font-size="11" letter-spacing="2" fill="var(--muted)">probably training a model, probably debugging hardware</text>
-  <text class="mono" x="952" y="66" font-size="15" text-anchor="end" fill="var(--muted)">Krish-Envy28&#160;&#160;&#183;&#160;&#160;India&#160;&#160;&#183;&#160;&#160;&#169; 2025</text>
+  <g stroke="var(--dim)" stroke-width="1">
+    <line x1="44" y1="24" x2="52" y2="24"/><line x1="48" y1="20" x2="48" y2="28"/>
+    <line x1="948" y1="24" x2="956" y2="24"/><line x1="952" y1="20" x2="952" y2="28"/>
+  </g>
+  <circle class="ring" cx="60" cy="66" r="5" stroke="var(--accent)" stroke-width="1.2" fill="none"/>
+  <circle class="dot" cx="60" cy="66" r="4" fill="var(--accent)"/>
+  <text class="mono" x="82" y="63" font-size="12" letter-spacing="3" fill="var(--ink)">STATUS &#8212; BUILDING</text>
+  <text class="mono" x="82" y="84" font-size="11" letter-spacing="1.5" fill="var(--muted)">design systems, AI workflows &amp; embedded prototypes</text>
+  <text class="mono" x="952" y="68" font-size="13.5" text-anchor="end" fill="var(--muted)"><tspan class="display" fill="var(--ink)">Envy</tspan><tspan fill="var(--accent)">.</tspan>&#160;&#160;&#183;&#160;&#160;Krish-Envy28&#160;&#160;&#183;&#160;&#160;India&#160;&#160;&#183;&#160;&#160;&#169; 2026</text>
 </svg>

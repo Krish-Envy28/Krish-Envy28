@@ -1,17 +1,22 @@
-<svg viewBox="0 0 1000 92" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Section 04 — STACK">
+<svg viewBox="0 0 1000 84" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Section 04 — TELEMETRY">
   <style>
-    :root { --rule: #444444; --muted: #777777; --accent: #AAAAAA; --ghost: #2A2A2A; }
-    .mono { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
-    .draw { stroke: var(--rule); stroke-width: 1; stroke-dasharray: 760; stroke-dashoffset: 760; animation: d 1.3s cubic-bezier(.6,0,.2,1) .2s forwards; }
+    :root { --ink: #FFFFFF; --muted: #8E8E93; --dim: #52525B; --ghost: #18181B; --rule: #27272A; --accent: #FF5C00; }
+    .display { font-family: "Syne", "Space Grotesk", ui-sans-serif, system-ui, -apple-system, sans-serif; font-weight: 800; }
+    .mono { font-family: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; }
+    .draw { stroke: var(--rule); stroke-width: 1; stroke-dasharray: 760; stroke-dashoffset: 760; animation: d 1.2s cubic-bezier(.6,0,.2,1) .15s forwards; }
     @keyframes d { to { stroke-dashoffset: 0; } }
-    .f { opacity: 0; animation: f .8s ease .1s forwards; }
+    .f { opacity: 0; animation: f .7s ease .08s forwards; }
     @keyframes f { to { opacity: 1; } }
     @media (prefers-reduced-motion: reduce) { .draw,.f { animation: none; } .draw { stroke-dashoffset: 0; } .f { opacity: 1; } }
   </style>
   <g class="f">
-    <text class="mono" x="48" y="68" font-size="52" fill="var(--ghost)">04</text>
-    <text class="mono" x="128" y="58" font-size="14" fill="var(--accent)" letter-spacing="6">STACK</text>
-    <text class="mono" x="952" y="58" font-size="11" fill="var(--muted)" letter-spacing="2" text-anchor="end">~/04-stack</text>
+    <text class="display" x="48" y="62" font-size="48" fill="var(--ghost)">04</text>
+    <text class="mono" x="116" y="53" font-size="13" fill="var(--accent)" letter-spacing="2">//</text>
+    <text class="display" x="142" y="54" font-size="15" fill="var(--ink)" letter-spacing="4.5">TELEMETRY</text>
+    <text class="mono" x="952" y="53" font-size="10.5" fill="var(--muted)" letter-spacing="2" text-anchor="end">~/04-telemetry</text>
   </g>
-  <line class="draw" x1="248" y1="53" x2="831" y2="53"/>
+  <line class="draw" x1="298" y1="49" x2="772" y2="49"/>
+  <g stroke="var(--dim)" stroke-width="1" class="f">
+    <line x1="768" y1="49" x2="776" y2="49"/><line x1="772" y1="45" x2="772" y2="53"/>
+  </g>
 </svg>
