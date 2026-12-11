@@ -18,33 +18,14 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s01.svg"/><img src="assets/s01.svg" alt="01 — WHOAMI"/></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/whoami.svg"/><img src="assets/whoami.svg" alt="About Krish Shree Surya — Core Expertise &amp; Education"/></picture>
 
-<!-- ═══════════════════ 02 — SELECTED WORK ═══════════════════ -->
+<!-- ═══════════════════ 02 — NEURAL MAP ═══════════════════ -->
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s02.svg"/><img src="assets/s02.svg" alt="02 — SELECTED WORK"/></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects.svg"/><img src="assets/projects.svg" alt="Selected Projects — VOXORA and PATHFINDER AI"/></picture>
-
-<div align="center">
-  <sub>
-    <a href="https://voxoraai-six.vercel.app/"><code>LIVE ▸ VOXORA</code></a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://pathfinderai-mu.vercel.app/"><code>LIVE ▸ PATHFINDER AI</code></a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://envy-portfolio-v1.vercel.app/"><code>FULL ARCHIVE ▸ envy-portfolio-v1.vercel.app</code></a>
-  </sub>
-</div>
-
-<br/>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/experience.svg"/><img src="assets/experience.svg" alt="Experience &amp; Education — FlyRank AI, Cognifyz, CodeAlpha, SRIT"/></picture>
-
-<!-- ═══════════════════ 03 — NEURAL MAP ═══════════════════ -->
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s03.svg"/><img src="assets/s03.svg" alt="03 — NEURAL MAP"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s02.svg"/><img src="assets/s02.svg" alt="02 — NEURAL MAP"/></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/ecosystem.svg"/><img src="assets/ecosystem.svg" alt="ENVY.SYS project ecosystem neural map"/></picture>
 
-<!-- ═══════════════════ 04 — TELEMETRY ═══════════════════ -->
+<!-- ═══════════════════ 03 — TELEMETRY ═══════════════════ -->
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s04.svg"/><img src="assets/s04.svg" alt="04 — TELEMETRY"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s03.svg"/><img src="assets/s03.svg" alt="03 — TELEMETRY"/></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/telemetry.svg"/><img src="assets/telemetry.svg" alt="Language distribution, learning velocity, and counters"/></picture>
 
 <div align="center">
@@ -56,14 +37,14 @@
 
 </div>
 
-<!-- ═══════════════════ 05 — STACK ═══════════════════ -->
+<!-- ═══════════════════ 04 — STACK ═══════════════════ -->
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s05.svg"/><img src="assets/s05.svg" alt="05 — STACK"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s04.svg"/><img src="assets/s04.svg" alt="04 — STACK"/></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg"/><img src="assets/stack.svg" alt="Technical stack"/></picture>
 
-<!-- ═══════════════════ 06 — SIGNAL ═══════════════════ -->
+<!-- ═══════════════════ 05 — SIGNAL ═══════════════════ -->
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s06.svg"/><img src="assets/s06.svg" alt="06 — SIGNAL"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s05.svg"/><img src="assets/s05.svg" alt="05 — SIGNAL"/></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"/><img src="assets/footer.svg" alt="Current status"/></picture>
 
 <!-- ═══════════════════ VISITOR COUNTER ═══════════════════ -->
